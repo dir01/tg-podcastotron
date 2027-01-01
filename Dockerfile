@@ -24,7 +24,7 @@ RUN --mount=type=cache,target=/root/.cache/go-build \
     make build && \
     make sql-migrate LOCALBIN=/build/tools
 
-FROM alpine:3.24 AS app
+FROM alpine:3.25 AS app
 
 RUN apk add --no-cache make
 
